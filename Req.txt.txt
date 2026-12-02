@@ -2,3 +2,5 @@ Pandas == 3.2
 numpy
 keras
 pip==5.2
+MAIN HU GIAN
+DHOOM AGAIN MERA BLACK RANGER FUD GAYA
